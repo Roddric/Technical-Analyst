@@ -2,61 +2,61 @@
   "schema_version": 1,
   "ticker": "CRCL",
   "name": "Circle Internet Group",
-  "generated_at": "2026-12-16T09:55:21.224885+00:00",
-  "market_asof": "2026-12-14",
+  "generated_at": "2026-12-17T02:38:45.111072+00:00",
+  "market_asof": "2026-12-16",
   "refresh": {
     "ticker": "CRCL",
     "targets": {
       "CRCL": {
         "refresh_succeeded": true,
-        "rows": 385,
-        "market_asof": "2026-12-15"
+        "rows": 386,
+        "market_asof": "2026-12-16"
       }
     }
   },
   "indicators": {
     "overview": {
-      "current_price": 43.35,
-      "period_start": "2026-06-16",
-      "period_end": "2026-12-14",
-      "n_bars_total": 384,
+      "current_price": 40.71,
+      "period_start": "2026-06-18",
+      "period_end": "2026-12-16",
+      "n_bars_total": 386,
       "period_high": 103.28,
-      "period_low": 43.1,
-      "pct_from_high": -58.03,
-      "pct_from_low": 0.58
+      "period_low": 39.22,
+      "pct_from_high": -60.58,
+      "pct_from_low": 3.8
     },
     "trend": {
-      "sma20": 48.71,
-      "sma50": 66.33,
-      "sma200": 84.44,
+      "sma20": 47.17,
+      "sma50": 64.61,
+      "sma200": 83.86,
       "price_vs_sma20": "below",
       "price_vs_sma50": "below",
       "price_vs_sma200": "below",
-      "ema20": 50.66,
-      "ema50": 61.69,
+      "ema20": 48.86,
+      "ema50": 60.08,
       "ema_stack": "bearish",
       "sma50_200_cross": "death_cross",
       "cross_date": "2026-11-05"
     },
     "momentum": {
-      "rsi": 30.69,
-      "rsi_zone": "neutral",
+      "rsi": 27.95,
+      "rsi_zone": "oversold",
       "rsi_divergence": "none",
-      "macd": -6.1354,
-      "macd_signal": -6.7544,
-      "macd_hist": 0.619,
+      "macd": -6.1775,
+      "macd_signal": -6.5496,
+      "macd_hist": 0.3722,
       "macd_cross": "bullish",
       "macd_hist_trend": "contracting"
     },
     "volatility": {
-      "bb_upper": 55.9,
-      "bb_mid": 48.71,
-      "bb_lower": 41.52,
-      "percent_b": 0.127,
+      "bb_upper": 53.86,
+      "bb_mid": 47.17,
+      "bb_lower": 40.49,
+      "percent_b": 0.017,
       "bb_squeeze": false,
-      "atr": 4.0044,
-      "atr_pct": 9.24,
-      "expected_daily_range": 4.0,
+      "atr": 3.799,
+      "atr_pct": 9.33,
+      "expected_daily_range": 3.8,
       "volatility_direction": "contracting"
     },
     "volume": {
@@ -67,11 +67,11 @@
       "divergence": "none"
     },
     "levels": {
-      "support": 43.1,
-      "resistance": 99.97,
-      "dist_to_support_pct": 0.58,
-      "dist_to_resistance_pct": 130.61,
-      "risk_reward": 226.48
+      "support": 39.22,
+      "resistance": 97.45,
+      "dist_to_support_pct": 3.66,
+      "dist_to_resistance_pct": 139.38,
+      "risk_reward": 38.08
     },
     "support_resistance": {
       "available": true,
@@ -82,19 +82,19 @@
           "price": 43.35,
           "touches": 2,
           "last_touch": "2026-12-04",
-          "dist_pct": 0.0
+          "dist_pct": 6.48
         },
         {
           "price": 51.03,
           "touches": 3,
           "last_touch": "2026-12-09",
-          "dist_pct": 17.72
+          "dist_pct": 25.35
         },
         {
           "price": 55.31,
           "touches": 1,
           "last_touch": "2026-02-12",
-          "dist_pct": 27.59
+          "dist_pct": 35.86
         }
       ],
       "nearest_support": null,
@@ -151,9 +151,9 @@
         }
       ],
       "nearest_level": {
-        "ratio": 0.236,
-        "price": 65.98,
-        "dist_pct": 52.2
+        "ratio": 1.272,
+        "price": 16.76,
+        "dist_pct": -58.83
       }
     },
     "ticker": "CRCL",
@@ -165,9 +165,9 @@
       "max_inter_set_corr": 0.87,
       "veto": true,
       "long_only_suppressed": false,
-      "entry": 43.35,
-      "stop": 43.35,
-      "target": 43.35,
+      "entry": 40.71,
+      "stop": 40.71,
+      "target": 40.71,
       "size_fraction": 0.0,
       "set_contributions": {},
       "note": "direction/conviction are a deterministic function of out-of-sample IC; every number is rule-derived. eff_breadth<1.5 => one set dominates. eff_breadth is in-sample-optimistic (sets decorrelate less OOS), so it is an upper bound \u2014 weight the evidence, not the count. System is LONG-ONLY: direction is never 'short'. long_only_suppressed=true means the raw signal was bearish and was forced flat (no position) \u2014 read it as a bearish signal, NOT as 'no edge'."
@@ -177,31 +177,26 @@
   "seven_day_review": {
     "window_days": 7,
     "prior_reports_found": 5,
-    "window_start": "2026-12-07",
-    "window_end": "2026-12-14",
-    "price_change_pct": -4.871626069782753,
-    "rsi_min": 29.56,
+    "window_start": "2026-12-09",
+    "window_end": "2026-12-16",
+    "price_change_pct": -16.543665436654365,
+    "rsi_min": 27.95,
     "rsi_max": 36.9,
-    "council_transitions": [],
+    "council_transitions": [
+      {
+        "from_date": "2026-12-14",
+        "to_date": "2026-12-15",
+        "from": "flat",
+        "to": "long"
+      },
+      {
+        "from_date": "2026-12-15",
+        "to_date": "2026-12-16",
+        "from": "long",
+        "to": "flat"
+      }
+    ],
     "rows": [
-      {
-        "market_asof": "2026-12-07",
-        "price": 45.57,
-        "rsi": 29.56,
-        "macd_cross": "bullish",
-        "ema_stack": "bearish",
-        "council_state": "flat",
-        "conviction": 0.0
-      },
-      {
-        "market_asof": "2026-12-08",
-        "price": 46.42,
-        "rsi": 31.56,
-        "macd_cross": "bullish",
-        "ema_stack": "bearish",
-        "council_state": "flat",
-        "conviction": 0.0
-      },
       {
         "market_asof": "2026-12-09",
         "price": 48.78,
@@ -237,6 +232,24 @@
         "ema_stack": "bearish",
         "council_state": "flat",
         "conviction": 0.0
+      },
+      {
+        "market_asof": "2026-12-15",
+        "price": 41.17,
+        "rsi": 28.4,
+        "macd_cross": "bullish",
+        "ema_stack": "bearish",
+        "council_state": "long",
+        "conviction": 0.124
+      },
+      {
+        "market_asof": "2026-12-16",
+        "price": 40.71,
+        "rsi": 27.95,
+        "macd_cross": "bullish",
+        "ema_stack": "bearish",
+        "council_state": "flat",
+        "conviction": 0.0
       }
     ]
   },
@@ -244,11 +257,11 @@
     "status": "insufficient sample",
     "minimum_sample": 20,
     "horizon_bars": 5,
-    "n_archived": 95,
-    "n_directional": 13,
+    "n_archived": 96,
+    "n_directional": 14,
     "n_matured": 13,
-    "n_pending": 0,
-    "n_abstained": 81,
+    "n_pending": 1,
+    "n_abstained": 82,
     "hit_rate": 0.5384615384615384,
     "avg_signed_return": -0.012464026177614116,
     "outcomes": [
