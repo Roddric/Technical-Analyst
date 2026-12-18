@@ -1,6 +1,6 @@
 # Daily Technical Report — Circle Internet Group (CRCL)
 
-- Generated: 2026-12-17T02:38:45.111072+00:00
+- Generated: 2026-12-18T01:37:32.188392+00:00
 - Latest daily market bar: 2026-12-16
 - Explicit data refresh: successful
 - Scope: technical analysis only; latest daily bars are not tick-level real-time quotes.
